@@ -117,3 +117,9 @@ Made with ❤️ in Jessore, Bangladesh 🇧🇩
 [![Khan SaaS Suite live site screenshot](https://api.microlink.io/?url=https%3A%2F%2Fholleshakilkhan-bit.github.io%2Fkhan-saas-suite%2F&screenshot=true&meta=false&embed=screenshot.url)](https://holleshakilkhan-bit.github.io/khan-saas-suite/)
 
 *Live screenshot of [holleshakilkhan-bit.github.io/khan-saas-suite](https://holleshakilkhan-bit.github.io/khan-saas-suite/) — click the image to open the live demo.*
+
+## Automation
+
+<!-- automation-note:start -->
+> Automation note: CI code testing, code quality checks, CodeQL security scanning and Dependabot dependency updates are enabled via GitHub Actions. Last automated README check: 2026-12-17 (UTC).
+<!-- automation-note:end -->
